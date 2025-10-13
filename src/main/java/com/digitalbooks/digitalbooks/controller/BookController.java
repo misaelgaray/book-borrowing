@@ -23,6 +23,7 @@ public class BookController {
         this.bookBorrowingService = bookBorrowingService;
     }
 
+    @CrossOrigin(origins = "http://localhost:3000")
     @GetMapping
     public ResponseEntity<List<BookDTO>> getAllBooks() {
         List<BookDTO> books = bookService.findAll();
